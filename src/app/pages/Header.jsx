@@ -9,16 +9,16 @@ const Header = () => {
     const buttonClasses = 'text-[#EEEEEE] font-bold text-sm px-2 py-1 border-2 border-gray-100 hover:bg-[#00ADB5] rounded-lg transition duration-300';
     const buttons = (
         <>
-        <Link href="/prices" className="flex items-center">
+        <Link href="/pages/price" className="flex items-center">
             <button className={buttonClasses}>Árak</button>
         </Link>
-        <Link href="/reservation" className="flex items-center">
+        <Link href="/pages/booking" className="flex items-center">
             <button className={buttonClasses}>Időpontfoglalás</button>
         </Link>
         </>
     )
   return (
-    <nav className="text-zinc-100 fixed w-full">
+    <nav className="text-zinc-100 fixed w-full bg-[#222831] shadow-md z-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex items-center justify-between h-24">
                 <div className="flex flex-row w-full justify-between items-center">
